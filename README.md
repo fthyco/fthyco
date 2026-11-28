@@ -1,5 +1,5 @@
 <p align="center">
-  <code>I like machine learning</code>
+  <code>Human learner</code>
 </p>
 
 <br/>
